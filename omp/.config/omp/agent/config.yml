@@ -3,7 +3,7 @@
 # subscription (Anthropic, Codex, Grok) doesn't stall the role.
 defaultThinkingLevel: auto
 modelRoles:
-  default: anthropic/claude-opus-5-5          # ~Fable 5.1 quality at a third of the cost
+  default: openai-codex/gpt-6.3-astra
   slow: openai-codex/gpt-6-astra:high          # deep work; Fable is metered (extra cost) on Claude Pro
   plan: openai-codex/gpt-6-astra:high
   vision: anthropic/claude-opus-5-5:high
@@ -11,7 +11,7 @@ modelRoles:
   smol: xai-oauth/grok-4.7:low                 # scout runs this at medium; strong agent loops
   tiny: openai-codex/gpt-6-luna:low            # titles, one-shot text; no tool loops
   commit: openai-codex/gpt-6-luna:low
-  advisor: openai-codex/gpt-6-astra:high       # a different family reviews Claude's work
+  advisor: openai-codex/gpt-6-astra:high
   judge: typesafe/jev-latest
 features:
   unexpectedStopDetection: smart               # JEV judges whether a stop was premature
